@@ -1,0 +1,50 @@
+{
+  "name": "@reneturcios/mcp-sqlite-lite",
+  "version": "1.0.0",
+  "description": "A tiny read-only-by-default SQLite MCP server: list tables, describe schema, run SELECT queries. Zero dependencies, one npx command for Claude Code, Cursor and Codex.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "mcp-sqlite-lite": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CloudCorpRecords/mcp-sqlite-lite.git"
+  },
+  "homepage": "https://github.com/CloudCorpRecords/mcp-sqlite-lite#readme",
+  "bugs": {
+    "url": "https://github.com/CloudCorpRecords/mcp-sqlite-lite/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sqlite",
+    "database",
+    "mcp-server",
+    "cli",
+    "developer-tools",
+    "claude-code",
+    "cursor",
+    "codex",
+    "readonly"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
